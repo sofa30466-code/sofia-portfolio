@@ -1,0 +1,641 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sofia's personal creative and technology portfolio.">
+    <title>Sofia | Digital Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    
+<header class="site-header">
+    <a href="#home" class="logo">
+        <span class="logo-star">✦</span>
+        SOFIA
+    </a>
+
+    
+<nav>
+    <a href="#about" class="active">ABOUT</a>
+    <a href="#skills">SKILLS</a>
+    
+    <a href="#goals">GOALS</a>
+    <a href="#contacts">CONTACT</a>
+</nav>
+
+
+    <div class="header-socials">
+
+    <!-- INSTAGRAM -->
+    <a href="https://www.instagram.com/ankundin0va.s"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Instagram">
+
+        <svg viewBox="0 0 24 24" width="25" height="25"
+             fill="none" stroke="currentColor"
+             stroke-width="2" stroke-linecap="round"
+             stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="1"
+                    fill="currentColor" stroke="none"/>
+        </svg>
+
+    </a>
+
+    <!-- TELEGRAM -->
+    <a href="https://t.me/sofaxxx_j"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Telegram">
+        ➤
+    </a>
+
+</div>
+</header>
+
+
+    <main>
+        
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="hero-copy">
+
+        <p class="hero-greeting">
+            Hello, I'm 
+        </p>
+
+        <h1>SOFIA</h1>
+
+        <p class="hero-subtitle">
+            CREATIVE DEVELOPER
+            <br>
+            & DESIGNER
+        </p>
+
+        <a href="#about" class="hero-button">
+            EXPLORE MY WORLD
+            <span>✦</span>
+        </a>
+
+    </div>
+
+    <div class="hero-visual">
+
+        <div class="red-glow"></div>
+
+        <div class="portrait-frame">
+            <img src="images/sofia-hero.webp.png"
+                 alt="Sofia — portfolio portrait">
+        </div>
+
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        
+<!-- JELLY STAR DEFINITIONS -->
+<svg class="jelly-defs" aria-hidden="true">
+    <defs>
+        <radialGradient id="jellyFill" cx="30%" cy="22%" r="80%">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="12%" stop-color="#fff5fc"/>
+            <stop offset="30%" stop-color="#f8c9e6"/>
+            <stop offset="52%" stop-color="#d78ab9"/>
+            <stop offset="72%" stop-color="#a95c91"/>
+            <stop offset="88%" stop-color="#f6c6e8"/>
+            <stop offset="100%" stop-color="#ffffff"/>
+        </radialGradient>
+
+        <linearGradient id="jellyEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="40%" stop-color="#c88db8"/>
+            <stop offset="65%" stop-color="#ffffff"/>
+            <stop offset="100%" stop-color="#a66c9a"/>
+        </linearGradient>
+
+        <linearGradient id="jellyShine" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity=".95"/>
+            <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+        </linearGradient>
+
+        <symbol id="jelly-star-shape" viewBox="0 0 100 100">
+
+            <!-- Пухлая основа звезды -->
+            <path
+                d="M50 4
+                   C57 27 67 37 96 50
+                   C67 63 57 73 50 96
+                   C43 73 33 63 4 50
+                   C33 37 43 27 50 4Z"
+                fill="url(#jellyFill)"
+                stroke="url(#jellyEdge)"
+                stroke-width="2.5"
+                stroke-linejoin="round"
+            />
+
+            <!-- Внутренний объём -->
+            <path
+                d="M50 13
+                   C56 32 68 43 86 50
+                   C68 57 56 68 50 87
+                   C44 68 32 57 14 50
+                   C32 43 44 32 50 13Z"
+                fill="none"
+                stroke="#ffffff"
+                stroke-opacity=".45"
+                stroke-width="2"
+            />
+
+            <!-- Большой стеклянный блик -->
+            <path
+                d="M34 28 Q43 17 51 20"
+                fill="none"
+                stroke="white"
+                stroke-width="5"
+                stroke-linecap="round"
+                opacity=".95"
+            />
+
+            <!-- Маленький блик -->
+            <ellipse
+                cx="30" cy="35"
+                rx="4" ry="2"
+                fill="white"
+                opacity=".9"
+            />
+
+            <!-- Нижнее отражение -->
+            <path
+                d="M55 77 Q68 67 78 55"
+                fill="none"
+                stroke="#ffffff"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                opacity=".65"
+            />
+        </symbol>
+    </defs>
+</svg>
+
+<!-- JELLY STARS AROUND SOFIA -->
+
+<svg class="jelly-star jelly-star-1" viewBox="0 0 100 100">
+    <use href="#jelly-star-shape"/>
+</svg>
+
+<svg class="jelly-star jelly-star-2" viewBox="0 0 100 100">
+    <use href="#jelly-star-shape"/>
+</svg>
+
+<svg class="jelly-star jelly-star-3" viewBox="0 0 100 100">
+    <use href="#jelly-star-shape"/>
+</svg>
+
+<svg class="jelly-star jelly-star-4" viewBox="0 0 100 100">
+    <use href="#jelly-star-shape"/>
+</svg>
+
+<svg class="jelly-star jelly-star-5" viewBox="0 0 100 100">
+    <use href="#jelly-star-shape"/>
+</svg>
+
+<svg class="jelly-star jelly-star-6" viewBox="0 0 100 100">
+    <use href="#jelly-star-shape"/>
+</svg>
+
+<svg class="jelly-star jelly-star-7" viewBox="0 0 100 100">
+    <use href="#jelly-star-shape"/>
+</svg>
+
+<svg class="jelly-star jelly-star-8" viewBox="0 0 100 100">
+    <use href="#jelly-star-shape"/>
+</svg>
+
+
+        <div class="chrome-sphere sphere-one"></div>
+        <div class="chrome-sphere sphere-two"></div>
+        <div class="chrome-sphere sphere-three"></div>
+
+        <div class="dream-note">
+            DREAM BIG.
+            <br>
+            CREATE MORE.
+            <span>✦</span>
+        
+<div class="light-particles">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+        </div>
+
+        
+    </div>
+
+    <div class="hero-bottom">
+
+        <a href="#about" class="scroll-link">
+            <span class="mouse-icon">↓</span>
+            SCROLL DOWN
+        </a>
+
+        <div class="slide-controls">
+           
+<div class="slide-dots">
+    <span class="selected" data-slide="0" role="button" tabindex="0" aria-label="About"></span>
+    <span data-slide="1" role="button" tabindex="0" aria-label="Skills"></span>
+    <span data-slide="2" role="button" tabindex="0" aria-label="Projects"></span>
+    <span data-slide="3" role="button" tabindex="0" aria-label="Goals"></span>
+    <span data-slide="4" role="button" tabindex="0" aria-label="Contacts"></span>
+</div>
+ 
+
+            <button class="slide-next" aria-label="Next slide">
+    ✦
+</button>
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- ABOUT -->
+        
+<section class="about section" id="about">
+    <!-- 3D ДЕКОРАЦИИ -->
+<div class="about-universe" aria-hidden="true">
+    <div class="orbit orbit-one"></div>
+    <div class="orbit orbit-two"></div>
+
+    <div class="glass-sphere sphere-one"></div>
+    <div class="glass-sphere sphere-two"></div>
+    <div class="glass-sphere sphere-three"></div>
+</div>
+
+    <div class="about-card-area">
+        <div class="about-card">
+
+            <div class="about-card-front">
+                <img src="images/about-front.jpg" alt="Моя фотография">
+            </div>
+
+            <div class="about-card-back">
+                <img src="images/about-back.jpg" alt="Моя фотография">
+            </div>
+
+        </div>
+    </div>
+
+    
+<div class="about-info">
+
+    <div class="about-icon-rail">
+        <a href="#skills" title="Мои навыки">⌘</a>
+        <a href="#projects" title="Мои проекты">♡</a>
+        <a href="#goals" title="Мои цели">☆</a>
+        <a href="#contacts" title="Контакты">◇</a>
+    </div>
+
+    <div class="about-text">
+        <p class="eyebrow">ЗНАКОМСТВО СО МНОЙ ♡</p>
+
+        <h2>ОБО <span>МНЕ.</span></h2>
+
+        <p>Привет! Я София, студентка НИТУ МИСИС.</p>
+
+        <p>Я увлекаюсь танцами, дизайном, SMM и современными технологиями.</p>
+
+        <p>Сейчас я открываю для себя мир программирования, изучаю веб-разработку и постепенно создаю собственные проекты.</p>
+
+        <p>Мне нравится превращать идеи в красивые и функциональные решения.</p>
+    </div>
+
+</div>
+
+
+</section>
+
+
+        
+<!-- SKILLS -->
+<section class="skills section" id="skills">
+
+    <p class="eyebrow">MY CREATIVE & TECH WORLD</p>
+    <h2>MY <span>SKILLS.</span></h2>
+
+    <p class="skills-subtitle">
+        Explore my skills and watch what I can create.
+    </p>
+
+    <div class="skills-carousel">
+
+        <button class="skills-arrow skills-prev" aria-label="Previous skill">
+            &#10094;
+        </button>
+
+        <div class="skills-stage">
+
+            <!-- DANCE -->
+            <article class="skill-slide" data-index="0">
+                <div class="skill-slide-content">
+                    <span class="skill-number">01 / 04</span>
+                    <div class="skill-icon">✧</div>
+                    
+<div class="skill-heading">
+    <span class="skill-category">✦ DANCE</span>
+    <h3>DANCE.</h3>
+    <p>Move, express, shine.</p>
+    <span class="skill-sticker">✦</span>
+</div>
+
+
+                    
+<div class="skill-video landscape">
+    <video controls playsinline preload="metadata">
+        <source src="videos/dance.mp4" type="video/mp4">
+    </video>
+</div>
+
+                </div>
+            </article>
+
+            <!-- SMM -->
+            <article class="skill-slide" data-index="1">
+                <div class="skill-slide-content">
+                    <span class="skill-number">02 / 04</span>
+                    <div class="skill-icon">♡</div>
+                    
+<div class="skill-heading">
+    <span class="skill-category">♡ SMM</span>
+    <h3>SMM.</h3>
+    <p>Create, engage, inspire.</p>
+    <span class="skill-sticker">♡</span>
+</div>
+
+
+                    
+<div class="skill-video portrait">
+    <video controls playsinline preload="metadata">
+        <source src="videos/smm.mp4" type="video/mp4">
+    </video>
+</div>
+
+                </div>
+            </article>
+
+            <!-- PROGRAMMING -->
+            <article class="skill-slide" data-index="2">
+                <div class="skill-slide-content">
+                    <span class="skill-number">03 / 04</span>
+                    <div class="skill-icon">&lt;/&gt;</div>
+                    
+<div class="skill-heading">
+    <span class="skill-category">&lt;/&gt; DEVELOPMENT</span>
+    <h3>PROGRAMMING.</h3>
+    <p>Code. Build. Innovate.</p>
+    <span class="skill-sticker">&lt;/&gt;</span>
+</div>
+
+
+                    
+<div class="skill-video portrait">
+    <video controls playsinline preload="metadata">
+        <source src="videos/programming.mp4" type="video/mp4">
+    </video>
+</div>
+
+                </div>
+            </article>
+
+           
+<!-- SPORT -->
+<article class="skill-slide" data-index="3">
+    <div class="skill-slide-content">
+        <span class="skill-number">04 / 05</span>
+        <div class="skill-icon">♡</div>
+        
+<div class="skill-heading">
+    <span class="skill-category">✦ SPORT</span>
+    <h3>SPORT.</h3>
+    <p>Stronger, healthier, happier.</p>
+    <span class="skill-sticker">🏋️</span>
+</div>
+
+
+        
+<div class="skill-video portrait">
+    <video controls playsinline preload="metadata">
+        <source src="videos/sport.mp4" type="video/mp4">
+    </video>
+</div>
+
+    </div>
+</article>
+
+<!-- BEAUTY -->
+<article class="skill-slide" data-index="4">
+    <div class="skill-slide-content">
+        <span class="skill-number">05 / 05</span>
+        <div class="skill-icon">✧</div>
+        
+<div class="skill-heading">
+    <span class="skill-category">✧ BEAUTY</span>
+    <h3>BEAUTY.</h3>
+    <p>Care, glow, love yourself.</p>
+    <span class="skill-sticker">🎀</span>
+</div>
+
+
+        <div class="skill-video portrait">
+            <video controls playsinline preload="metadata">
+                <source src="videos/beauty.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+</article>
+
+
+        </div>
+
+        <button class="skills-arrow skills-next" aria-label="Next skill">
+            &#10095;
+        </button>
+
+       
+<div class="skills-pagination">
+    <button class="skill-dot active" data-slide="0"></button>
+    <button class="skill-dot" data-slide="1"></button>
+    <button class="skill-dot" data-slide="2"></button>
+    <button class="skill-dot" data-slide="3"></button>
+    <button class="skill-dot" data-slide="4"></button>
+</div>
+
+
+    </div>
+
+</section>
+
+
+
+
+        <!-- CONTACTS -->
+        
+<!-- CONTACTS -->
+<section class="contacts section" id="contacts">
+
+    <!-- 3D DECORATIONS -->
+    <div class="contacts-universe" aria-hidden="true">
+
+        <div class="contact-orbit orbit-a"></div>
+        <div class="contact-orbit orbit-b"></div>
+        <div class="contact-orbit orbit-c"></div>
+
+        <div class="contact-heart">
+            <svg viewBox="0 0 220 220">
+                <defs>
+                    <linearGradient id="heartGlass" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#ffb5d4"/>
+                        <stop offset="45%" stop-color="#e83c83"/>
+                        <stop offset="100%" stop-color="#5b102e"/>
+                    </linearGradient>
+                </defs>
+                <path d="M110 190 C85 165 18 115 18 65 C18 10 85 5 110 55 C135 5 202 10 202 65 C202 115 135 165 110 190Z"
+                    fill="url(#heartGlass)"
+                    fill-opacity=".22"
+                    stroke="#ff8abb"
+                    stroke-width="3"/>
+                <path d="M40 75 C35 38 75 20 100 52"
+                    fill="none" stroke="#ffd6e8"
+                    stroke-width="5" stroke-linecap="round"/>
+            </svg>
+        </div>
+
+        <div class="contact-bow">
+            <svg viewBox="0 0 260 190">
+                <defs>
+                    <linearGradient id="bowGlass" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#ffd1e5"/>
+                        <stop offset="50%" stop-color="#e83c83"/>
+                        <stop offset="100%" stop-color="#6c1237"/>
+                    </linearGradient>
+                </defs>
+                <path d="M130 88 C85 10 15 15 20 75 C25 115 90 125 130 95"
+                    fill="url(#bowGlass)" fill-opacity=".35"
+                    stroke="#ff8abb" stroke-width="3"/>
+                <path d="M130 88 C175 10 245 15 240 75 C235 115 170 125 130 95"
+                    fill="url(#bowGlass)" fill-opacity=".35"
+                    stroke="#ff8abb" stroke-width="3"/>
+                <path d="M130 88 L100 175 L135 145 L160 180 L145 95"
+                    fill="url(#bowGlass)" fill-opacity=".4"
+                    stroke="#ff8abb" stroke-width="2"/>
+                <ellipse cx="132" cy="90" rx="17" ry="20"
+                    fill="#f66da7" stroke="#ffd0e3" stroke-width="2"/>
+            </svg>
+        </div>
+
+        <div class="contact-sphere sphere-a"></div>
+        <div class="contact-sphere sphere-b"></div>
+        <div class="contact-sphere sphere-c"></div>
+
+        <span class="contact-star star-a">✧</span>
+        <span class="contact-star star-b">✦</span>
+        <span class="contact-star star-c">✧</span>
+        <span class="contact-star star-d">✦</span>
+
+        <span class="contact-particle particle-a"></span>
+        <span class="contact-particle particle-b"></span>
+        <span class="contact-particle particle-c"></span>
+        <span class="contact-particle particle-d"></span>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="contacts-content">
+
+        <p class="eyebrow">
+            <span class="eyebrow-line"></span>
+            LET'S CONNECT
+            <span class="eyebrow-line"></span>
+        </p>
+
+        <h2>CONTACT <span>ME.</span></h2>
+
+        <p class="contacts-subtitle">
+            Find me on social media.
+            <span class="subtitle-heart">♡</span>
+        </p>
+
+        <div class="social-links">
+
+            <a href="https://www.instagram.com/ankundin0va.s?knvt=MTduNDRkYWp1eDF1Mw%3D%3D&utm_source=qr"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Instagram">
+
+                <svg viewBox="0 0 24 24" width="23" height="23"
+                     fill="none" stroke="currentColor"
+                     stroke-width="2" stroke-linecap="round"
+                     stroke-linejoin="round">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.5" r="1"
+                            fill="currentColor" stroke="none"/>
+                </svg>
+
+                <span>INSTAGRAM</span>
+                <span class="social-sparkle">✦</span>
+            </a>
+
+            <a href="https://t.me/sofaxxx_j"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Telegram">
+
+                <svg viewBox="0 0 24 24" width="23" height="23"
+                     fill="currentColor">
+                    <path d="M21.5 3.5 18.3 20c-.2 1.2-.9 1.5-1.8.9l-5-3.7-2.4 2.3c-.3.3-.6.6-1.2.6l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6.5 13.7 1.6 12.2c-1.1-.3-1.1-1.1.2-1.6L20.7 3.3c.9-.3 1.6.2.8.2z"/>
+                </svg>
+
+                <span>TELEGRAM</span>
+                <span class="social-sparkle">✦</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+    </main>
+
+    <button id="backToTop" title="Back to top" aria-label="Back to top">
+        ↑
+    </button>
+
+    <footer>
+        <p>© <span id="year"></span> Sofia. All rights reserved.</p>
+        <p>MADE WITH ♥ BY SOFIA</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
